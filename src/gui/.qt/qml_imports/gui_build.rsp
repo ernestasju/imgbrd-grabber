@@ -1,0 +1,9 @@
+-rootPath
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui
+-cmake-output
+-output-file
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui/.qt/qml_imports/gui_build.cmake
+-importPath
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui
+-importPath
+C:/Qt/6.9.2/mingw_64/qml
