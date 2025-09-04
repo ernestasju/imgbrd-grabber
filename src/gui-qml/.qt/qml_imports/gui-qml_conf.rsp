@@ -1,0 +1,11 @@
+-rootPath
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui-qml
+-cmake-output
+-output-file
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui-qml/.qt/qml_imports/gui-qml_conf.cmake
+-importPath
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui-qml
+-importPath
+C:/Qt/6.9.2/mingw_64/qml
+-qrcFiles
+D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui-qml/.qt/rcc/gui-qml_shaders.qrc

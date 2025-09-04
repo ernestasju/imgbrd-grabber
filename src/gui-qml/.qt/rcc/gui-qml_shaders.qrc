@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="src/vendor/OpacityMask.frag.qsb">D:/Git/github.com/ernestasju/imgbrd-grabber/src/gui-qml/.qsb/src/vendor/OpacityMask.frag.qsb</file>
+  </qresource>
+</RCC>
+
